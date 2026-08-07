@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anil Kumar Singh | Portfolio</title>
+
+  <link href="anil.jpg" rel="icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-text">INITIALIZING</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header">
+    <div class="logo">AKS<span>.dev</span></div>
+    <nav>
+      <ul id="navLinks">
+        <li><a href="#home"         class="nav-link">Home</a></li>
+        <li><a href="#about"        class="nav-link">About</a></li>
+        <li><a href="#projects"     class="nav-link">Projects</a></li>
+        <li><a href="#skills"       class="nav-link">Skills</a></li>
+        <li><a href="#certificates" class="nav-link">Certs</a></li>
+        <li><a href="#contact"      class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="https://drive.google.com/file/d/1_Ro_NF5KF1ezBd71VmjJtiN90MEdSGU2/view?usp=sharing" class="resume-btn"><span>Resume ↗</span></a>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-tag">// Full Stack Developer</div>
+        <h1>Hi, I'm<br><span class="name">Anil Kumar Singh</span></h1>
+        <div class="typing-wrap">
+          <span id="typed-text"></span><span class="typing-cursor"></span>
+        </div>
+        <p class="hero-desc">
+          I build scalable web applications with clean UI, performance optimization,
+          and modern development practices. Turning ideas into digital experiences.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary"><i class="fas fa-folder-open"></i> View Projects</a>
+          <a href="#contact"  class="btn-outline"><i class="fas fa-paper-plane"></i> Hire Me</a>
+        </div>
+        <div class="stats-row">
+          <div class="stat">
+            <div class="stat-num" data-target="2">0</div>
+            <div class="stat-label">Projects Built</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-target="7">0</div>
+            <div class="stat-label">Skills Mastered</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-target="2">0</div>
+            <div class="stat-label">Certificates</div>
+          </div>
+        </div>
+    <div class="hero-socials">
+    <a href="https://github.com/anil-kumarsingh" target="_blank" class="social-icon" title="GitHub">
+        <i class="fab fa-github"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/anil-kumar-singh-467144295" target="_blank" class="social-icon" title="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://x.com/its_Singh_Anil" target="_blank" class="social-icon" title="Twitter">
+        <i class="fab fa-twitter"></i>
+    </a>
+
+    <a href="mailto:singhanil2005anil@gmail.com" class="social-icon" title="Email">
+        <i class="fas fa-envelope"></i>
+    </a>
+</div>
+      </div>
+      <div class="hero-right">
+        <div class="avatar-wrap">
+          <div class="avatar-ring-2"></div>
+          <div class="avatar-ring"></div>
+          <div class="avatar-circle"><img src="anil.jpg" alt="Anil Kumar Singh" class="profile-image" ></div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about-section">
+    <div class="section-label">// 01. about me</div>
+    <h2 class="section-title">Who I <span class="accent">Am</span></h2>
+    <div class="section-line"></div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I'm <strong>Anil Kumar Singh</strong> — a passionate Full Stack Developer and UI Architect
+          focused on crafting clean, scalable digital experiences. I blend technical precision
+          with creative thinking.
+        </p>
+        <p>
+          I specialize in <strong>React, Node.js, and MongoDB</strong>, building end-to-end web solutions.
+          I'm currently open to internships and junior developer roles where I can grow and contribute.
+        </p>
+        <ul class="info-list">
+          <li><span class="info-key">Role</span>     Full Stack Developer</li>
+          <li><span class="info-key">Stack</span>    MERN</li>
+          <li><span class="info-key">Status</span>   Open to Work ✓</li>
+          <li><span class="info-key">Location</span> India</li>
+        </ul>
+      </div>
+      <div class="timeline reveal">
+        <div class="tl-item">
+          <div class="tl-year">2026 — Present</div>
+          <div class="tl-title">Full Stack Development</div>
+          <div class="tl-sub">Building MERN stack projects & exploring UI architecture</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2025</div>
+          <div class="tl-title">Adobe India Hackathon</div>
+          <div class="tl-sub">Participated & received Certificate of Participation</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2024</div>
+          <div class="tl-title">Cybersecurity Certification</div>
+          <div class="tl-sub">Completed course on online safety & risk management</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2023</div>
+          <div class="tl-title">Started Web Development</div>
+          <div class="tl-sub">Began learning HTML, CSS & JavaScript fundamentals</div>
+        </div>
+      </div>
+    </div>
+    <div class="divider"></div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects-section">
+    <div class="section-label">// 02. projects</div>
+    <h2 class="section-title">Featured <span class="accent">Work</span></h2>
+    <div class="section-line"></div>
+    <div class="project-grid">
+
+      <div class="project-card">
+        <span class="featured-badge">Featured</span>
+        <div class="project-icon">🌤️</div>
+        <h3>Weather Prediction App</h3>
+        <p>Real-time weather analytics dashboard with live API integration, forecast charts, and location-based data.</p>
+        <div class="tech-tags">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">API</span>
+        </div>
+        <div class="card-links">
+          <a href="#" class="card-link"><i class="fas fa-external-link-alt"></i> Live</a>
+          <a href="#" class="card-link"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">🎨</div>
+        <h3>Portfolio Website</h3>
+        <p>Modern responsive portfolio with particle animations, typing effects, smooth scroll, and custom cursor.</p>
+        <div class="tech-tags">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">UI/UX</span>
+        </div>
+        <div class="card-links">
+          <a href="#" class="card-link"><i class="fas fa-external-link-alt"></i> Live</a>
+          <a href="#" class="card-link"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+
+      <div class="project-card" style="opacity:0.5; border-style:dashed;">
+        <div class="project-icon">🚀</div>
+        <h3>Next Project</h3>
+        <p>Something exciting is being built. Stay tuned for the next release.</p>
+        <div class="tech-tags">
+          <span class="tech-tag">Coming Soon</span>
+        </div>
+      </div>
+
+    </div>
+    <div class="divider"></div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills-section">
+    <div class="section-label">// 03. skills</div>
+    <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+    <div class="section-line"></div>
+    <div class="skills-categories">
+
+      <div class="skill-cat">
+        <h3>Frontend</h3>
+        <div class="skill-item">
+          <div class="skill-name"><span>HTML5</span><span class="skill-pct">90%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>CSS3</span><span class="skill-pct">85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>JavaScript</span><span class="skill-pct">80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>React</span><span class="skill-pct">75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <h3>Backend &amp; DB</h3>
+        <div class="skill-item">
+          <div class="skill-name"><span>Node.js</span><span class="skill-pct">70%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>MongoDB</span><span class="skill-pct">65%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="65"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>REST APIs</span><span class="skill-pct">72%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="72"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <h3>Tools &amp; Other</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">GitHub</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">Figma</span>
+          <span class="skill-tag">npm</span>
+          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">Cybersecurity</span>
+          <span class="skill-tag">Responsive Design</span>
+        </div>
+      </div>
+
+    </div>
+    <div class="divider"></div>
+  </section>
+
+  <!-- ===== CERTIFICATES ===== -->
+  <section id="certificates" class="certs-section">
+    <div class="section-label">// 04. certificates</div>
+    <h2 class="section-title">My <span class="accent">Achievements</span></h2>
+    <div class="section-line"></div>
+    <div class="cert-grid">
+
+      <div class="cert-card">
+        <div class="cert-icon">🔐</div>
+        <h3>Cybersecurity Basics</h3>
+        <p>Understanding online safety, risk management, threat detection, and security fundamentals for modern systems.</p>
+        <div class="cert-issuer">Issued · 2024</div>
+        <div class="cert-glow"></div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-icon">🏆</div>
+        <h3>Adobe India Hackathon</h3>
+        <p>Certificate of Participation — collaborated with a team to deliver an innovative solution under time constraints.</p>
+        <div class="cert-issuer">Adobe India · 2025</div>
+        <div class="cert-glow"></div>
+      </div>
+
+    </div>
+    <div class="divider"></div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact-section">
+    <div class="section-label">// 05. contact</div>
+    <h2 class="section-title">Let's <span class="accent">Connect</span></h2>
+    <div class="section-line"></div>
+    <div class="contact-wrapper">
+      <div class="contact-info reveal">
+        <p>I'm currently open to internships and junior developer roles. Have a project idea or just want to say hi? My inbox is always open.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-text"> singhanil2005anil@gmail.com</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <div class="contact-item-label">GitHub</div>
+              <div class="contact-item-text">github.com/anilkumarsingh</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <div class="contact-item-label">LinkedIn</div>
+              <div class="contact-item-text">linkedin.com/in/anil-kumar-singh-467144295</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <form 
+  class="contact-form" 
+  id="contactForm" 
+  action="https://formspree.io/f/xgobzdkk"
+  method="POST">
+
+  <div class="form-group">
+    <label>Your Name</label>
+    <input
+      type="text"
+      name="name"
+      placeholder="Type Your Name"
+      required />
+  </div>
+
+  <div class="form-group">
+    <label>Email Address</label>
+    <input
+      type="email"
+      name="email"
+      placeholder="YourEmail@gmail.com"
+      required />
+  </div>
+
+  <div class="form-group">
+    <label>Subject</label>
+    <input
+      type="text"
+      name="subject"
+      placeholder="Internship Opportunity" />
+  </div>
+
+  <div class="form-group">
+    <label>Message</label>
+    <textarea
+      name="message"
+      placeholder="Type Your Message..."
+      required></textarea>
+  </div>
+
+  <button type="submit" class="submit-btn">
+    <i class="fas fa-paper-plane"></i> Send Message
+  </button>
+
+  <div class="form-success" id="formSuccess">
+    ✓ Message sent successfully! I'll get back to you soon.
+  </div>
+
+</form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-logo">AKS.dev</div>
+    <p>© 2026 Anil Kumar Singh — Built with Code</p>
+    <div class="footer-socials">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+   <script src="index.js"></script> 
+
+</body>
+</html>
